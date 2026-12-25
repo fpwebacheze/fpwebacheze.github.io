@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>香蕉扎进桃子流牛奶_香蕉桃子牛奶特调_鲜果现制饮品</title>
+<meta name="description" content="香蕉扎进桃子流牛奶是专注香蕉桃子牛奶特调的饮品品牌，甄选当季鲜果与当日生牛乳，现点现制，全国门店供应香蕉桃桃牛奶与季节限定热饮。">
+<meta name="keywords" content="香蕉扎进桃子流牛奶,香蕉桃子牛奶,香蕉桃桃牛奶,鲜果牛奶特调,香蕉蜜桃奶昔">
+<meta name="theme-color" content="#d8455f">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --peach:#d8455f;
+  --peach-dark:#bd3a52;
+  --peach-soft:#ffe3e8;
+  --banana:#f2c14e;
+  --banana-soft:#fdf3d7;
+  --ink:#221c2c;
+  --muted:#736b82;
+  --bg:#f8f5fc;
+  --surface:#ffffff;
+  --line:#e7e1f2;
+  --radius:20px;
+  --shadow-s:0 6px 18px rgba(34,28,44,.07);
+  --shadow-m:0 16px 40px rgba(34,28,44,.13);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  font-size:clamp(.94rem,.4vw + .86rem,1.04rem);
+  line-height:1.78;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.28;letter-spacing:-.01em}
+.wrap{width:100%;max-width:72rem;margin:0 auto;padding:0 1.15rem}
+@media(min-width:900px){.wrap{padding:0 2rem}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(248,245,252,.86);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.72rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:800;letter-spacing:.02em}
+.logo-mark{
+  width:2rem;height:2rem;flex:none;border-radius:12px;
+  display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--banana),var(--peach));
+  color:#fff;font-size:.95rem;font-weight:700;
+}
+.logo-text{font-size:clamp(.9rem,2.6vw,1.04rem)}
+.nav-toggle{
+  display:none;width:2.75rem;height:2.75rem;padding:0;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  cursor:pointer;flex-direction:column;gap:5px;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .2s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.primary-nav{display:none}
+.primary-nav.open{
+  display:block;position:absolute;left:0;right:0;top:100%;
+  background:var(--surface);border-bottom:1px solid var(--line);
+  box-shadow:var(--shadow-s);padding:.6rem 1.15rem 1.1rem;
+}
+.primary-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.primary-nav a{
+  display:block;padding:.62rem .85rem;border-radius:12px;text-decoration:none;
+  font-weight:600;font-size:.93rem;transition:background .2s,color .2s;
+}
+.primary-nav a:hover,.primary-nav a:focus-visible{background:var(--peach-soft);color:var(--peach);outline:none}
+.copy-btn{
+  margin-top:.5rem;width:100%;border:1px solid var(--peach);background:var(--peach);color:#fff;
+  border-radius:999px;padding:.55rem 1rem;font-size:.88rem;font-weight:700;cursor:pointer;
+  font-family:inherit;transition:background .2s,transform .2s;
+}
+.copy-btn:hover{background:var(--peach-dark);transform:translateY(-1px)}
+@media(min-width:900px){
+  .nav-toggle{display:none}
+  .primary-nav{display:block}
+  .primary-nav ul{flex-direction:row;align-items:center;gap:.2rem}
+  .primary-nav.open{position:static;box-shadow:none;background:transparent;border:none;padding:0}
+  .copy-btn{margin-top:0;width:auto;margin-left:.5rem;padding:.5rem 1rem;font-size:.86rem}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(2.8rem,7vw,5rem);
+  background:
+    radial-gradient(1100px 560px at 86% -8%,#ffe4ea 0%,rgba(255,228,234,0) 62%),
+    radial-gradient(880px 500px at 6% 112%,#fdf0cf 0%,rgba(253,240,207,0) 58%),
+    var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.05fr .95fr}}
+.eyebrow{
+  display:inline-block;margin:0 0 .8rem;font-size:.76rem;font-weight:700;letter-spacing:.16em;
+  color:var(--peach);background:var(--peach-soft);border-radius:999px;padding:.32rem .85rem;
+}
+.hero h1{font-size:clamp(1.85rem,5.4vw,3.35rem);margin:0 0 1rem;font-weight:800}
+.lead{margin:0;color:var(--muted);font-size:clamp(.98rem,1.5vw,1.08rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--peach);color:#fff;box-shadow:0 10px 22px rgba(216,69,95,.28)}
+.btn-primary:hover{background:var(--peach-dark);transform:translateY(-2px)}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--peach);color:var(--peach);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(216,69,95,.4);outline-offset:2px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:1.9rem 0 0}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--peach);font-weight:800;line-height:1.2}
+.hero-stats span{font-size:.83rem;color:var(--muted)}
+.hero-figure{margin:0;position:relative}
+.hero-figure img{
+  width:100%;border-radius:26px;box-shadow:var(--shadow-m);
+  aspect-ratio:9/11;object-fit:cover;background:linear-gradient(135deg,var(--banana-soft),var(--peach-soft));
+  transform:rotate(1.4deg);
+}
+.hero-figure figcaption{
+  margin-top:.9rem;font-size:.82rem;color:var(--muted);text-align:center;
+}
+
+/* ---------- Sections ---------- */
+.section{padding:clamp(2.8rem,7vw,5.2rem) 0}
+.section-alt{background:var(--surface)}
+.section-head{max-width:44em;margin-bottom:clamp(1.6rem,4vw,2.6rem)}
+.section-head h2{font-size:clamp(1.45rem,3.4vw,2.1rem);margin:.35rem 0 .7rem}
+.section-head p{margin:0;color:var(--muted)}
+.kicker{font-size:.76rem;font-weight:700;letter-spacing:.18em;color:var(--peach);margin:0;text-transform:uppercase}
+
+/* Story */
+.story-grid{display:grid;grid-template-columns:1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+@media(min-width:900px){.story-grid{grid-template-columns:1fr 1fr}}
+.story-figure{margin:0}
+.story-figure img{width:100%;border-radius:var(--radius);box-shadow:var(--shadow-s);aspect-ratio:4/3;object-fit:cover;background:var(--banana-soft)}
+.story-text p{color:var(--muted);margin:0 0 1rem}
+.story-text p strong{color:var(--ink)}
+.pledges{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.9rem;margin-top:1.4rem}
+.pledge{
+  background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--banana);
+  border-radius:14px;padding:.9rem 1rem;
+}
+.pledge h3{margin:0 0 .2rem;font-size:.98rem}
+.pledge p{margin:0;font-size:.84rem;color:var(--muted)}
+
+/* Menu */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;
+  padding:.5rem 1.15rem;font-size:.87rem;font-weight:600;color:var(--muted);
+  cursor:pointer;font-family:inherit;transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.chip:hover{border-color:var(--peach);color:var(--peach);transform:translateY(-1px)}
+.chip.is-active{background:var(--peach);border-color:var(--peach);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(216,69,95,.35);outline-offset:2px}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.4rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-m);border-color:#f0d9df}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--peach-soft)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{align-self:flex-start;font-size:.71rem;font-weight:700;letter-spacing:.06em;color:var(--peach);background:var(--peach-soft);border-radius:999px;padding:.2rem .7rem}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.card-meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem}
+.price{font-weight:800;color:var(--peach);font-size:1.06rem;margin-right:auto}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:var(--bg);border-radius:999px;padding:.32rem .72rem;font-size:.8rem;
+  color:var(--muted);cursor:pointer;font-family:inherit;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--peach);color:var(--peach)}
+.like-btn.is-liked{background:var(--peach);border-color:var(--peach);color:#fff}
+.fav-btn.is-fav{background:var(--banana-soft);border-color:var(--banana);color:#8a6212}
+.menu-empty{margin:1.5rem 0 0;color:var(--muted);font-size:.9rem}
+
+/* Craft */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;counter-reset:step}
+.step{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.35rem;position:relative;transition:transform .3s,box-shadow .3s;
+}
+.section-alt .step{background:var(--bg)}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-s)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:block;font-size:1.05rem;font-weight:800;color:var(--peach);
+  margin-bottom:.55rem;letter-spacing:.06em;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem}
+.step p{margin:0;font-size:.89rem;color:var(--muted)}
+.craft-note{margin:1.8rem 0 0;padding:1.15rem 1.35rem;border-radius:var(--radius);background:var(--banana-soft);border:1px solid #f0dfae;font-size:.9rem;color:#7a5c0f}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.news-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.news-item:hover{transform:translateY(-5px);box-shadow:var(--shadow-s);border-color:#f0d9df}
+.news-date{font-size:.76rem;font-weight:700;letter-spacing:.08em;color:var(--peach)}
+.news-item h3{margin:0;font-size:1rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:52rem}
+details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1rem 1.25rem;transition:border-color .2s}
+details[open]{border-color:#f0d9df}
+summary{
+  cursor:pointer;font-weight:700;font-size:.97rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--peach);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+summary:focus-visible{outline:3px solid rgba(216,69,95,.35);outline-offset:3px;border-radius:8px}
+details p{margin:.75rem 0 0;font-size:.9rem;color:var(--muted)}
+
+/* Footer */
+.site-footer{background:var(--ink);color:#ded8ea;padding:clamp(2.4rem,5vw,3.6rem) 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:1.8rem}
+@media(min-width:768px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h2,.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.footer-brand p{font-size:.88rem;color:#b9b0cc;margin:0;max-width:32em}
+.footer-nav ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.footer-nav a{text-decoration:none;font-size:.88rem;color:#b9b0cc;transition:color .2s}
+.footer-nav a:hover,.footer-nav a:focus-visible{color:var(--banana)}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.81rem;color:#8e86a3;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:3rem;height:3rem;border-radius:50%;
+  border:none;background:var(--peach);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow-m);opacity:0;visibility:hidden;transform:translateY(8px);
+  transition:opacity .3s,transform .3s,visibility .3s,background .2s;z-index:40;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--peach-dark)}
+.to-top:focus-visible{outline:3px solid rgba(255,255,255,.6);outline-offset:2px}
+.toast{
+  position:fixed;left:50%;bottom:4.5rem;transform:translate(-50%,14px);
+  background:var(--ink);color:#fff;padding:.72rem 1.25rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-m);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:60;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"香蕉扎进桃子流牛奶",
+      "description":"专注香蕉桃子牛奶特调的现制饮品品牌，甄选当季鲜果与当日生牛乳。",
+      "slogan":"整根香蕉捣进蜜桃，再灌满生牛乳",
+      "url":"https://www.banana-peach-milk.example/",
+      "foundingDate":"2020"
+    },
+    {
+      "@type":"WebSite",
+      "name":"香蕉扎进桃子流牛奶",
+      "url":"https://www.banana-peach-milk.example/",
+      "inLanguage":"zh-CN",
+      "description":"香蕉桃子牛奶特调饮品品牌官网，提供招牌菜单、制作工艺与门店动态。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="香蕉扎进桃子流牛奶 官方首页">
+      <span class="logo-mark" aria-hidden="true">🍌</span>
+      <span class="logo-text">香蕉扎进桃子流牛奶</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#menu">招牌菜单</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><button class="copy-btn" id="copyLink" type="button">复制页面链接</button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">鲜果捣压 · 生牛乳直送 · 现点现制</p>
+        <h1 id="heroTitle">香蕉扎进桃子流牛奶</h1>
+        <p class="lead">整根香蕉压进当季蜜桃果肉，再沿杯壁缓缓注入冰凉生牛乳，三层风味在杯底叠出绵密的一口。门店全程现点现做，水果在四小时内售完即止，不预打、不隔夜。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">查看招牌菜单</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12</strong><span>直营门店</span></li>
+          <li><strong>6</strong><span>年现制经验</span></li>
+          <li><strong>4</strong><span>季节限定款</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/bananapeachmilk/900/1100" alt="玻璃杯中整根香蕉捣入蜜桃果肉并注入鲜牛奶的特写" width="900" height="1100" loading="eager" decoding="async">
+        <figcaption>上午现打的香蕉桃子牛奶，果肉比牛奶更早沉到杯底</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Brand Story</p>
+        <h2 id="storyTitle">从一枚香蕉与一颗蜜桃开始</h2>
+        <p>我们把水果放在最前面，把多余的东西全部拿掉。</p>
+      </div>
+      <div class="story-grid">
+        <figure class="story-figure">
+          <img src="https://picsum.photos/seed/peachbananastory/900/700" alt="门店吧台上摆放的香蕉、蜜桃与生牛乳原料组合" width="900" height="700" loading="lazy" decoding="async">
+        </figure>
+        <div class="story-text">
+          <p><strong>香蕉扎进桃子流牛奶</strong>的第一杯，诞生在 2020 年的一间小厨房里。创始人林向把一整根香蕉捣进刚剥开的蜜桃果肉，再倒入清晨送到的鲜牛乳，意外得到一杯层次分明的特调。六年过去，配方被反复调整，那套动作却始终没变。</p>
+          <p>我们坚持以「水果不打浆、牛奶不兑水、糖浆不预制」为底线。所有门店共享同一套水果验收标准：香蕉要七分熟、带微酸果香，蜜桃必须当日到店、当日处理。每一杯香蕉桃子牛奶都由店员现场捣压，果肉纤维完整保留，喝到最后一口仍能尝到桃子颗粒。</p>
+          <div class="pledges">
+            <div class="pledge">
+              <h3>不打浆</h3>
+              <p>手工捣压保留果肉，出杯即见层次。</p>
+            </div>
+            <div class="pledge">
+              <h3>不兑水</h3>
+              <p>只用 4℃ 冷藏生牛乳，甜度靠水果。</p>
+            </div>
+            <div class="pledge">
+              <h3>不隔夜</h3>
+              <p>水果四小时未售完即下架处理。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="menu" aria-labelledby="menuTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Signature Menu</p>
+        <h2 id="menuTitle">香蕉桃桃牛奶与季节特调</h2>
+        <p>六款常驻与限定饮品，按你的口味拣选，点击标签即可筛选。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按饮品类别筛选">
+        <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="latte" aria-pressed="false">牛奶特调</button>
+        <button class="chip" type="button" data-filter="shake" aria-pressed="false">冰沙奶昔</button>
+        <button class="chip" type="button" data-filter="hot" aria-pressed="false">热饮限定</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+
+        <article class="card" data-cat="latte">
+          <img src="https://picsum.photos/seed/classic-bp/800/600" alt="经典香蕉桃桃牛奶，杯壁可见蜜桃果肉与牛奶分层" width="800" height="600" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">牛奶特调</span>
+            <h3>香蕉桃桃牛奶</h3>
+            <p>整根香蕉捣泥铺垫，加入蜜桃果肉，再注满冰凉生牛乳，品牌的定番之作。</p>
+            <div class="card-meta">
+              <span class="price">¥26</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shake">
+          <img src="https://picsum.photos/seed/peach-banana-shake/800/600" alt="香蕉蜜桃冰沙奶昔，杯顶撒有蜜桃果粒碎" width="800" height="600" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">冰沙奶昔</span>
+            <h3>蜜桃香蕉奶昔</h3>
+            <p>香蕉与蜜桃冰镇打碎，兑入希腊酸奶增稠，口感像融化的冰沙云朵。</p>
+            <div class="card-meta">
+              <span class="price">¥29</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hot">
+          <img src="https://picsum.photos/seed/warm-banana-peach/800/600" alt="冬季限定的香蕉桃桃热牛奶，表面浮着微焦香蕉片" width="800" height="600" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">热饮限定</span>
+            <h3>香蕉桃桃热牛奶</h3>
+            <p>蜜桃熬成温润果浆，兑入加热到 65℃ 的牛奶，微焦香蕉片浮在最上层。</p>
+            <div class="card-meta">
+              <span class="price">¥24</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">74</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="latte">
+          <img src="https://picsum.photos/seed/cloud-latte/800/600" alt="桃桃香蕉浮云拿铁，浅烘浓缩咖啡缓缓注入香蕉牛奶" width="800" height="600" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">牛奶特调</span>
+            <h3>桃桃香蕉浮云拿铁</h3>
+            <p>香蕉牛奶打底，再浇入浅烘浓缩，咖啡油脂像一层浮云悬在果香之上。</p>
+            <div class="card-meta">
+              <span class="price">¥32</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">63</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shake">
+          <img src="https://picsum.photos/seed/banana-smoothie/800/600" alt="香蕉蜜桃思慕雪，杯壁挂着均匀的牛奶边" width="800" height="600" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">冰沙奶昔</span>
+            <h3>香蕉蜜桃思慕雪</h3>
+            <p>双果冷冻后打成细雪，杯壁滚一圈牛奶，喝前轻搅，果香会扑面而来。</p>
+            <div class="card-meta">
+              <span class="price">¥28</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">81</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hot">
+          <img src="https://picsum.photos/seed/osmanthus-milk/800/600" alt="桂花桃桃热牛乳，杯口飘着细碎的干桂花" width="800" height="600" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tag">热饮限定</span>
+            <h3>桂花桃桃热牛乳</h3>
+            <p>蜜桃与干桂花同煮，滤净后兑热牛奶，尾韵留着一点清甜的花香。</p>
+            <div class="card-meta">
+              <span class="price">¥23</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">52</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="menu-empty" id="menuEmpty" hidden>该分类下暂时没有饮品，换一个标签看看吧。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Craft</p>
+        <h2 id="craftTitle">一杯香蕉桃子牛奶的四道工序</h2>
+        <p>从选果到出杯，平均用时 3 分 20 秒，每一步都看得见。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选果验收</h3>
+          <p>香蕉要求七分熟、表皮无斑块；蜜桃当日到店，压手感与香气是两道硬指标。</p>
+        </div>
+        <div class="step">
+          <h3>手工捣压</h3>
+          <p>用捣棒把整根香蕉压成粗泥，蜜桃切块同压，保留纤维与颗粒，绝不用机器打浆。</p>
+        </div>
+        <div class="step">
+          <h3>沿壁注奶</h3>
+          <p>4℃ 冷藏生牛乳沿杯壁缓缓注入，让果肉垫底、牛奶居中，形成三层结构。</p>
+        </div>
+        <div class="step">
+          <h3>静置融合</h3>
+          <p>出杯前静置 90 秒，让香蕉的绵密与桃肉的清甜在牛奶里自然交换味道。</p>
+        </div>
+      </div>
+      <p class="craft-note">小提示：香蕉扎进桃子流牛奶不加任何预制糖浆，甜度全部来自成熟香蕉与蜜桃本身。若想要更清爽的口感，可在点单时说明「少果肉」，店员会为你减轻半份捣压果泥。</p>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">News</p>
+        <h2 id="newsTitle">品牌动态与门店资讯</h2>
+        <p>限定上新、门店调整与每一件和香蕉桃子相关的小事。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <span class="news-date">2026-12-18</span>
+          <h3>冬季热饮限定上线，十二城门店同步</h3>
+          <p>香蕉桃桃热牛奶与桂花桃桃热牛乳正式进入冬季菜单，热饮杯型同步升级为双层隔热。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-30</span>
+          <h3>香蕉桃桃牛奶礼盒装开启预约</h3>
+          <p>含两瓶冷压香蕉桃桃乳与一罐蜜桃果肉，适合家庭分享，首批限量三千份。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-12</span>
+          <h3>静安店重装开业，新增现切果肉吧台</h3>
+          <p>吧台置于临街一侧，顾客可以近距离看到香蕉捣压与蜜桃现切的完整过程。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-10-09</span>
+          <h3>获评年度新式饮品口碑品牌</h3>
+          <p>在消费者投票环节中，香蕉桃子牛奶系列以复购率第一的成绩入选年度榜单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faqTitle">关于香蕉桃子牛奶的常见问题</h2>
+        <p>点单前最常被问到的五件事，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>香蕉桃桃牛奶的甜度可以调整吗？</summary>
+          <p>可以。门店默认使用水果本身的天然甜度，如需更甜可加一份熟香蕉泥，如需清爽可减少半份果肉，均不额外加价。</p>
+        </details>
+        <details>
+          <summary>为什么香蕉必须在门店现场捣压？</summary>
+          <p>香蕉一旦提前打浆，果肉纤维会迅速氧化、出水，绵密感在两小时内明显下降。现场捣压能保证出杯时的结构与香气。</p>
+        </details>
+        <details>
+          <summary>喝不完的香蕉桃子牛奶可以冷藏多久？</summary>
+          <p>建议在两小时内饮用完毕。若需冷藏，请拧紧杯盖并置于 4℃ 环境，最长不超过四小时，饮用前请轻摇杯身。</p>
+        </details>
+        <details>
+          <summary>门店可以堂食吗，需要提前预约吗？</summary>
+          <p>十二家门店均设有堂食座位，工作日下午 14:00 至 17:00 位置相对宽松，周末建议错峰到店，无需预约。</p>
+        </details>
+        <details>
+          <summary>有乳糖不耐受也能喝的版本吗？</summary>
+          <p>有。门店提供无乳糖鲜牛乳替换选项，风味差异很小，点单时说明即可，替换加价两元。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h2>香蕉扎进桃子流牛奶</h2>
+        <p>把整根香蕉捣进蜜桃果肉，再灌满冰冰的生牛乳。六年来我们只做这一件事：让水果先说话，让牛奶慢一点到场。</p>
+      </div>
+      <nav class="footer-nav" aria-label="页脚导航">
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#menu">招牌菜单</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+      <div class="footer-nav">
+        <h3>到店信息</h3>
+        <ul>
+          <li><a href="#top">全国十二家直营门店</a></li>
+          <li><a href="#menu">营业时间 10:00 - 21:30</a></li>
+          <li><a href="#faq">无乳糖版本可选</a></li>
+          <li><a href="#news">限定上新优先通知</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 香蕉扎进桃子流牛奶 官方站点</span>
+      <span>香蕉桃子牛奶 · 鲜果现制饮品</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var nav = document.getElementById("primaryNav");
+  var navToggle = document.getElementById("navToggle");
+
+  if (nav && navToggle) {
+    navToggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    nav.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        if (nav.classList.contains("open")) {
+          nav.classList.remove("open");
+          navToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    });
+  }
+
+  /* ---------- 菜单标签筛选 ---------- */
+  var chips = document.querySelectorAll(".chip");
+  var cards = document.querySelectorAll("#menuGrid .card");
+  var emptyTip = document.getElementById("menuEmpty");
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      chips.forEach(function (c) {
+        c.classList.remove("is-active");
+        c.setAttribute("aria-pressed", "false");
+      });
+      chip.classList.add("is-active");
+      chip.setAttribute("aria-pressed", "true");
+
+      var filter = chip.getAttribute("data-filter");
+      var shown = 0;
+      cards.forEach(function (card) {
+        var match = filter === "all" || card.getAttribute("data-cat") === filter;
+        card.hidden = !match;
+        if (match) { shown++; }
+      });
+      if (emptyTip) { emptyTip.hidden = shown !== 0; }
+    });
+  });
+
+  /* ---------- 点赞数字变化 ---------- */
+  document.querySelectorAll(".like-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var counter = btn.querySelector(".like-count");
+      var icon = btn.querySelector("span[aria-hidden]");
+      var liked = btn.classList.toggle("is-liked");
+      var value = parseInt(counter.textContent, 10) || 0;
+      counter.textContent = liked ? value + 1 : Math.max(0, value - 1);
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+      if (icon) { icon.textContent = liked ? "♥" : "♡"; }
+    });
+  });
+
+  /* ---------- 收藏状态切换 ---------- */
+  document.querySelectorAll(".fav-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var on = btn.classList.toggle("is-fav");
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.textContent = on ? "★ 已收藏" : "☆ 收藏";
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(message) {
+    if (!toast) { return; }
+    toast.textContent = message;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2200);
+  }
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById("copyLink");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          showToast("页面链接已复制，快去分享给朋友吧");
+        }).catch(function () {
+          fallbackCopy(url);
+        });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+  }
+  function fallbackCopy(text) {
+    var area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(area);
+    showToast(ok ? "页面链接已复制，快去分享给朋友吧" : "当前浏览器不支持自动复制，请手动复制地址栏链接");
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  if (toTop) {
+    window.addEventListener("scroll", function () {
+      if (window.scrollY > 420) {
+        toTop.classList.add("show");
+      } else {
+        toTop.classList.remove("show");
+      }
+    }, { passive: true });
+
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+})();
+</script>
+
+</body>
+</html>
